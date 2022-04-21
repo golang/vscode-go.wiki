@@ -1,4 +1,3 @@
-# Debug Adapter
 
 The [Debug Adapter](../src/debugAdapter) runs in a separate Node.js process, which is spawned by VS Code when you debug Go code.
 
@@ -15,11 +14,11 @@ This codebase is currently in flux: We are working on using [`Delve`'s native DA
 
 ## Before you begin
 
-Before you start working on your change, please read the [contribution guidelines](contributing.md). This document assumes that you are already familiar with the process of [building](contributing.md#setup), [running](contributing.md#run), and [sideloading](contributing.md#sideload) the VS Code Go extension.
+Before you start working on your change, please read the [contribution guidelines](contributing). This document assumes that you are already familiar with the process of [building](contributing#setup), [running](contributing#run), and [sideloading](contributing#sideload) the VS Code Go extension.
 
 ## Debug only the Debug Adapter
 
-As a next step, you may want to debug the Debug Adapter, in order to understand how your change work with [Delve](tools.md#delve).
+As a next step, you may want to debug the Debug Adapter, in order to understand how your change work with [Delve](tools#delve).
 
 **NOTE: Since the Debug Adapter runs in a separate process from the rest of the extension, the steps below only enable you to debug the Debug Adapter code, not the entire extension. To debug the entire extension, as well as the debug adapter, see the instructions [below](#debug-the-entire-extension).**
 
@@ -49,7 +48,7 @@ First, ensure that you can [build and run VS Code](https://github.com/Microsoft/
 Next, follow these steps:
 
 1. Open an instance of VS Code that you have built from source.
-2. [Sideload](contributing.md#sideload) your local `vscode-go` extension to the local instance of VS Code. This can be done by copying the contents of the `vscode-go` directory into `$HOME/.vscode-oss-dev/extensions/ms-vscode.go` (the exact location may vary by OS).
+2. [Sideload](contributing#sideload) your local `vscode-go` extension to the local instance of VS Code. This can be done by copying the contents of the `vscode-go` directory into `$HOME/.vscode-oss-dev/extensions/ms-vscode.go` (the exact location may vary by OS).
 3. Open the `vscode` folder in Visual Studio Code.
 4. Launch the VS Code debug instance (OSS - Code) by choosing the `Launch VS Code` debug configuration from the drop-down in the Run view. Add breakpoints as needed.
 5. In another instance of VS Code, open the `vscode-go` folder. Choose the `Launch as server` debug configuration in the Run view. Add breakpoints as desired in the [`vscode-go/src/debugAdapter/goDebug.ts`](../src/debugAdapter/goDebug.ts) file.

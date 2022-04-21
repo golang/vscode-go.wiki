@@ -1,4 +1,3 @@
-# Extension UI
 
 ## Using The Go Status Bar
 
