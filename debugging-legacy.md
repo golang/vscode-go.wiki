@@ -455,3 +455,9 @@ This extension does not provide general support for debugging projects containin
 [VS Code variables]: https://code.visualstudio.com/docs/editor/variables-reference
 [snippets]: https://code.visualstudio.com/docs/editor/userdefinedsnippets
 [Command Palette]: https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette
+
+
+---
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/debugging-legacy.md)
+
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/debugging-legacy.md) and send a PR.

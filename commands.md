@@ -261,3 +261,9 @@ Reset the Go Env for the active workspace.
 ### `Go: Run Vulncheck (Experimental)`
 
 Run go vulncheck.
+
+
+---
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/commands.md)
+
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/commands.md) and send a PR.

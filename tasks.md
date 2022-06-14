@@ -81,3 +81,9 @@ If you want to invoke tools other than `go`, you will have to move the `"command
 Learn more by reading the [VS Code Tasks] documentation.
 
 [VS Code Tasks]: https://code.visualstudio.com/docs/editor/tasks
+
+
+---
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/tasks.md)
+
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/tasks.md) and send a PR.

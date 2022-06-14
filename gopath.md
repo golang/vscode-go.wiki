@@ -82,3 +82,9 @@ This can be done by setting [`"go.toolsGopath"`](settings#go.toolsGopath) to an 
 The extension will fall back to your existing `GOPATH` if tools are not found in the [`go.toolsGopath`](settings#go.toolsGopath) directory.
 
 [Go modules]: https://go.dev/blog/using-go-modules
+
+
+---
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/gopath.md)
+
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/gopath.md) and send a PR.

@@ -45,3 +45,9 @@ define the GitHub Actions-based CI workflow.
 A new version of the [Go Nightly](nightly) extension, based on the current `master` branch, is released at least once a day between Monday and Thursday. Learn more in the [Go Nightly documentation](nightly).
 
 The daily release process is automated via a GitHub Action. See [`.github/workflows/release.yml`](../.github/workflows/release.yml) and [`build/all.bash`](../build/all.bash).
+
+
+---
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/testing.md)
+
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/testing.md) and send a PR.

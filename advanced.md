@@ -113,3 +113,9 @@ If you see an "inconsistent vendoring" error, please report it at
 
 
 [Command Palette]: https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette
+
+
+---
+[*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/advanced.md)
+
+Update [the source](https://github.com/golang/vscode-go/edit/master/docs/advanced.md) and send a PR.
