@@ -266,10 +266,6 @@ Edit the Go Env for the active workspace.
 
 Reset the Go Env for the active workspace.
 
-### `Go: Run Vulncheck (Preview)`
-
-Run vulnerability check. See https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck for more details about the analysis.
-
 
 ---
 [*✏️ Want to contribute to this wiki?*](https://github.com/golang/vscode-go/edit/master/docs/commands.md)
