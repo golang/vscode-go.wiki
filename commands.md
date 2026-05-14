@@ -38,6 +38,14 @@ See the currently set GOROOT.
 
 List all the Go tools being used by this extension along with their locations.
 
+### `Package Outline: Sort By Name`
+
+Sort Package Outline symbols alphabetically.
+
+### `Package Outline: Sort By Position`
+
+Sort Package Outline symbols by source position.
+
 ### `Go: Test Function At Cursor`
 
 Runs a unit test at the cursor.
